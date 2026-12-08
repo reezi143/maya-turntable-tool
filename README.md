@@ -1,7 +1,7 @@
 # maya-turntable-tool
 Reyah Surani
 ANGM 3311.01
-GitHub Repo: 
+GitHub Repo: https://github.com/reezi143/maya-turntable-tool.git
 
 Tool that is meant to make a turntable in Maya by running a script. Features include:
     # Creating a camera in distance relative to a selcted object,
